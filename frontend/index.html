@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Mini Ders Programı</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Mini Ders Programı Hazırlama</h2>
+
+    <form id="dersForm">
+        <input type="text" id="ad" placeholder="Ders Adı" required>
+        <select id="gun">
+            <option>Pazartesi</option>
+            <option>Salı</option>
+            <option>Çarşamba</option>
+            <option>Perşembe</option>
+            <option>Cuma</option>
+        </select>
+        <input type="text" id="saat" placeholder="Örn: 09:00-11:00" required>
+        <input type="text" id="derslik" placeholder="Derslik (Örn: D101)" required>
+        <button type="submit">Ekle</button>
+    </form>
+
+    <p id="mesaj"></p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Ders Adı</th>
+                <th>Gün</th>
+                <th>Saat</th>
+                <th>Derslik</th>
+                <th>İşlem</th>
+            </tr>
+        </thead>
+        <tbody id="dersTablosu"></tbody>
+    </table>
+
+    <script src="app.js"></script>
+</body>
+</html>

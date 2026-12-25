@@ -1,0 +1,19 @@
+# Python önbellek ve derlenmiş dosyalar
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Sanal ortamlar (kullanıyorsan)
+venv/
+.venv/
+env/
+
+# Editör (VS Code) ayarları - hem ana dizin hem alt klasörler için
+.vscode/
+
+# Ortam değişkenleri / gizli anahtarlar (ileride eklersen)
+.env
+
+# İşletim sistemi artıkları
+.DS_Store
+Thumbs.db
