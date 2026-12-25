@@ -8,6 +8,19 @@
 <body>
     <h2>Mini Ders Programı Hazırlama</h2>
 
+    <!-- JWT Giriş / Çıkış Bölümü -->
+    <div id="girisKutusu" style="margin-bottom: 20px;">
+        <form id="loginForm" style="display: flex; gap: 10px; align-items: center;">
+            <input type="text" id="username" placeholder="Kullanıcı Adı (admin)" required>
+            <input type="password" id="password" placeholder="Şifre (1234)" required>
+            <button type="submit">Giriş Yap</button>
+        </form>
+        <div id="oturumBilgisi" style="display: none; gap: 10px; align-items: center;">
+            <span id="kullaniciYazi"></span>
+            <button type="button" id="cikisBtn" class="sil">Çıkış Yap</button>
+        </div>
+    </div>
+
     <form id="dersForm">
         <input type="text" id="ad" placeholder="Ders Adı" required>
         <select id="gun">
